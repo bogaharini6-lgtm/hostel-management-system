@@ -1,0 +1,25 @@
+{
+  "name": "nexus-hostels-fullstack",
+  "version": "1.0.0",
+  "description": "Nexus Hostels - Full-Stack Hostel Management System",
+  "scripts": {
+    "start": "npm run start:dev",
+    "start:dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd nexus && npm run dev",
+    "start:prod": "concurrently \"npm run start:backend:prod\" \"npm run start:frontend:prod\"",
+    "start:backend:prod": "cd backend && npm start",
+    "start:frontend:prod": "cd nexus && npm run build && npm run preview",
+    "install:all": "npm install && cd backend && npm install && cd ../nexus && npm install",
+    "setup:db": "cd backend && node setup-db.js",
+    "dev": "npm run start:dev",
+    "build": "cd nexus && npm run build",
+    "clean": "cd nexus && rm -rf dist && cd ../backend && rm -rf node_modules && cd ../nexus && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["hostel", "management", "fullstack", "react", "nodejs", "mysql"],
+  "author": "Nexus Hostels Team",
+  "license": "MIT"
+}
