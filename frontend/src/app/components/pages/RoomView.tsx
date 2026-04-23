@@ -336,10 +336,10 @@ export function RoomView() {
         {[
           { label: 'Room Number', value: 'A-201' },
           { label: 'Floor', value: '2nd Floor' },
-          { label: 'Room Type', value: 'Double Sharing' },
+          { label: 'Room Type', value: 'Quad Room' },
           { label: 'Area', value: '180 sq ft' },
           { label: 'Amenities', value: 'AC, WiFi, Attached Bath' },
-          { label: 'Occupancy', value: '2/2' }
+          { label: 'Occupancy', value: '2/4' }
         ].map((detail, index) => (
           <motion.div
             key={detail.label}
